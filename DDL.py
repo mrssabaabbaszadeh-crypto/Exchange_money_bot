@@ -91,12 +91,34 @@ def create_alert_table():
     conn.close()
     print('table alert created successfully')
 
+
+def create_wallet_table():
+    """جدول کیف پول کاربران"""
+    conn = mysql.connector.connection.MySQLConnection(**database_config, database=database_name)
+    cur = conn.cursor()
+    cur.execute("""
+                CREATE TABLE WALLET (
+                    `ID`                INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+                    `USER_CID`          BIGINT UNSIGNED NOT NULL,
+                    `CURRENCY_ID`       INT UNSIGNED NOT NULL,
+                    `BALANCE`           BIGINT UNSIGNED NOT NULL DEFAULT 0,
+                    `LAST_UPDATE`       DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+                    FOREIGN KEY (USER_CID) REFERENCES CUSTOMER(CID),
+                    FOREIGN KEY (CURRENCY_ID) REFERENCES CURRENCY(ID),
+                    UNIQUE KEY (USER_CID, CURRENCY_ID)
+                ) AUTO_INCREMENT=1000;""")
+    conn.commit()
+    cur.close()
+    conn.close()
+    print('table wallet created successfully')
+
 if __name__ == '__main__':
     drop_n_create_database(database_name)
     create_customer_table()
     create_currency_table()
     create_transaction_table()
     create_alert_table()
+    create_wallet_table()
 
 
 

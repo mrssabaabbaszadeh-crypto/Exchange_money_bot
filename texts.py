@@ -1,48 +1,109 @@
-Texts = {
+TEXTS = {
     'fa': {
-        'send_name': "لطفا اسم خودتان را وارد کنید:",
-        'send_last_name': "لطفا نام خانوادگی خود را وارد کنید:",
-        'welcome': "به ربات صرافی خوش آمدید!",
-        'main_menu': "منوی اصلی:",
-        'price_title': "قیمت لحظه ای:",
-        'wallet_title': "کیف پول شما:",
-        'history_title': "تاریخچه تراکنش‌ها:",
-        'alert_title': "بخش هشدار قیمتی:",
-        'help_title': "راهنمای ربات صرافی:",
-        'no_transaction': "هیچ تراکنشی یافت نشد!",
-        'confirm_convert': "آیا تأیید میکنید؟",
-        'convert_done': "تبدیل با موفقیت انجام شد!",
-        'canceled': "عملیات لغو شد.",
-        'back_to_menu': "بازگشت به منو",
-        'select_currency': "ارز مبدا را انتخاب کنید:",
-        'select_amount': "مقدار را انتخاب کنید:",
-        'enter_manual': "لطفاً مقدار را به عدد وارد کنید:",
-        'enter_valid_number': "لطفاً یک عدد معتبر وارد کنید:",
-        'button_1': "دکمه اول",
-        'button_2': "دکمه دوم",
-        'button_3': "دکمه سوم",
-    },
-    'en': {
-        'send_name': "Please enter your name:",
-        'send_last_name': "Please enter your last name:",
-        'welcome': "Welcome to Exchange Bot!",
-        'main_menu': "Main Menu:",
-        'price_title': "Live Prices:",
-        'wallet_title': "Your Wallet:",
-        'history_title': "Transaction History:",
-        'alert_title': "Price Alert Section:",
-        'help_title': "Exchange Bot Help:",
-        'no_transaction': "No transactions found!",
-        'confirm_convert': "Do you confirm?",
-        'convert_done': "Conversion completed successfully!",
-        'canceled': "Operation canceled.",
-        'back_to_menu': "Back to menu",
-        'select_currency': "Select currency:",
-        'select_amount': "Select amount:",
-        'enter_manual': "Please enter the amount:",
-        'enter_valid_number': "Please enter a valid number:",
-        'button_1': "Button 1",
-        'button_2': "Button 2",
-        'button_3': "Button 3",
-    },
+        # ===== منوی اصلی =====
+        'main_menu': 'منوی اصلی',
+        'price_btn': 'قیمت لحظه ای',
+        'wallet_btn': 'کیف پول من',
+        'convert_btn': 'تبدیل ارز',
+        'history_btn': 'تاریخچه',
+        'alert_btn': 'هشدار قیمتی',
+        'help_btn': 'راهنما',
+        
+        # ===== پیام‌های عمومی =====
+        'welcome': 'به ربات صرافی خوش آمدید!',
+        'back_btn': 'بازگشت',
+        'cancel_btn': 'انصراف',
+        'confirm_btn': 'تأیید',
+        'blocked': 'شما بلاک هستید!',
+        'no_access': 'شما دسترسی ندارید!',
+        'error': 'خطایی رخ داده است. لطفاً دوباره تلاش کنید.',
+        'invalid_input': 'لطفاً از دکمه‌های منو یا دستورات استفاده کنید.',
+        'invalid_number': 'لطفاً یک عدد معتبر وارد کنید.',
+        
+        # ===== قیمت لحظه‌ای =====
+        'price_title': 'قیمت لحظه ای:',
+        
+        # ===== کیف پول =====
+        'wallet_title': 'کیف پول شما:',
+        
+        # ===== تبدیل ارز =====
+        'convert_title': 'تبدیل ارز',
+        'select_currency': 'ارز مبدا را انتخاب کنید:',
+        'select_amount': 'مقدار را انتخاب کنید:',
+        'manual': 'دستی',
+        'confirm_title': 'تأیید نهایی',
+        'confirm_summary': '\n\nخلاصه تبدیل:\n─────────────────\nارز: {0}\nمقدار: {1}\nنرخ: {2:,} تومان\n─────────────────\nمجموع: {3:,} تومان',
+        'convert_done': 'تبدیل با موفقیت انجام شد!',
+        'convert_result': '\n\n{0} {1} = {2:,} تومان',
+        
+        # ===== تاریخچه =====
+        'history_title': 'تاریخچه تراکنش‌ها',
+        'no_transaction': 'هیچ تراکنشی یافت نشد!',
+        
+        # ===== هشدار قیمتی =====
+        'alert_title': 'بخش هشدار قیمتی',
+        'alert_new': 'هشدار جدید',
+        'alert_list': 'هشدارهای من',
+        'select_currency_alert': 'انتخاب ارز برای هشدار',
+        'alert_price': 'لطفاً قیمت هدف را برای',
+        'alert_list_title': 'لیست هشدارهای شما',
+        'no_alert': 'هیچ هشداری ثبت نشده است!',
+        'alert_done': 'هشدار برای {0} در قیمت {1:,} تومان ثبت شد!',
+        'alert_triggered': 'هشدار قیمتی!\n{0} به قیمت {1:,} تومان رسید.',
+        
+        # ===== راهنما =====
+        'help_title': 'راهنمای ربات',
+        'help_content': '\n\n─────────────────\nقیمت لحظه ای: نمایش قیمت ارزها و طلا\nکیف پول: نمایش موجودی شما\nتبدیل ارز: تبدیل ارز با ۳ مرحله\nتاریخچه: مشاهده تراکنش‌ها\nهشدار: ثبت و مدیریت هشدار',
+        
+        # ===== فاکتور =====
+        'invoice_title': 'فاکتور خرید ارز',
+        'invoice_user': 'نام کاربر:',
+        'invoice_date': 'تاریخ:',
+        'invoice_id': 'شماره تراکنش:',
+        'invoice_row': 'ردیف',
+        'invoice_currency': 'ارز',
+        'invoice_amount': 'مقدار',
+        'invoice_total': 'مبلغ (تومان)',
+        'invoice_total_label': 'جمع کل:',
+        'invoice_caption': 'فاکتور خرید شما\n─────────────────\n{0} {1} = {2:,} تومان\nتاریخ: {3}',
+        
+        # ===== کامندها =====
+        'help_command': 'دستورات:',
+        'send_name': 'نام خود را وارد کنید:',
+        'send_last_name': 'نام خانوادگی را وارد کنید:',
+        'full_name': 'نام کامل: {0} {1}',
+        'keyboard_demo': 'دکمه‌های معمولی:',
+        'user_info': 'اطلاعات کاربر:\n─────────────────────\nنام: {0}\nنام خانوادگی: {1}\nیوزرنیم: {2}\nموجودی: {3:,} تومان\nوضعیت: {4}',
+        'user_not_found': 'کاربر یافت نشد!',
+        'support_message': 'پیام خود را ارسال کنید تا به پشتیبانی ارسال شود.',
+        'support_done': 'پیام به پشتیبانی ارسال شد.',
+        'req_contact': 'شماره خود را ارسال کنید:',
+        'send_contact': 'ارسال شماره',
+        'send_location': 'ارسال موقعیت',
+        'phone_done': 'شماره ثبت شد: {0}',
+        'phone_error': 'لطفاً شماره خود را ارسال کنید.',
+        'location_done': 'موقعیت: {0}, {1}',
+        'edit_msg': 'این پیام ویرایش میشود...',
+        'edit_done': 'پیام ویرایش شد!',
+        'delete_msg': 'این پیام حذف میشود...',
+        
+        # ===== ادمین =====
+        'broadcast_msg': 'پیام همگانی را وارد کنید:',
+        'broadcast_done': 'پیام برای {0} کاربر ارسال شد.',
+        'unblocked': 'کاربر {0} آنبلاک شد.',
+        'unblock_format': 'فرمت: /unblock CID',
+        'invalid_cid': 'CID نامعتبر است.',
+        'spam_info': 'اطلاعات اسپم کاربر {0}:\n─────────────────────\nامتیاز اسپم: {1}/{2}\nوضعیت: {3}\nانقضا: {4}',
+        'spam_format': 'فرمت: /spam_info CID',
+        
+        # ===== دکمه‌های نمونه =====
+        'button1': 'دکمه ۱',
+        'button2': 'دکمه ۲',
+        'button3': 'دکمه ۳',
+        
+        # ===== Anti-Spam =====
+        'spam_warning': 'لطفاً از ارسال پیام‌های مکرر خودداری کنید!',
+        'spam_score': 'امتیاز اسپم شما: {0}/{1}',
+        'back_to_menu': 'بازگشت به منو',
+    }
 }
